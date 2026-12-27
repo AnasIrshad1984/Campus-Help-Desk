@@ -33,6 +33,12 @@ print("Total backup size (MB):", round(total_mb, 2))
 print("Total backup size (GB):", round(total_gb, 2))
 print("Estimated transfer time (seconds):", round(transfer_seconds, 2))
 print("Estimated transfer time (minutes):", round(transfer_minutes, 2))
+if transfer_seconds < 60:
+    print("Transfer category: short")
+elif transfer_seconds <= 600:
+    print("Transfer category: moderate")
+else:
+    print("Transfer category: long")
 
 if total_gb <= available_gb:
     remaining_gb = available_gb - total_gb
