@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f6fa;
+    color: #243247;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: min(900px, 92%);
+    margin: 0 auto;
+}
+
+.site-header {
+    padding: 48px 0 42px;
+    background: #183b63;
+    color: white;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #c8ddf5;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.15;
+}
+
+.header-text {
+    max-width: 620px;
+    margin: 14px 0 0;
+    color: #e5eef8;
+}
+
+main {
+    padding-top: 28px;
+    padding-bottom: 24px;
+}
+
+.card {
+    margin-bottom: 20px;
+    padding: 24px;
+    border: 1px solid #e0e7ef;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(24, 59, 99, 0.05);
+}
+
+h2 {
+    margin: 0 0 12px;
+    color: #183b63;
+    font-size: 1.35rem;
+}
+
+.card p:last-child,
+.card ul:last-child {
+    margin-bottom: 0;
+}
+
+.steps,
+.info-card ul {
+    padding-left: 22px;
+}
+
+.steps li,
+.info-card li {
+    margin: 8px 0;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.info-grid .card {
+    margin-bottom: 0;
+}
+
+.small-note {
+    color: #66758a;
+    font-size: 0.9rem;
+}
+
+footer {
+    padding: 24px 8px 8px;
+    color: #526176;
+    text-align: center;
+    font-size: 0.92rem;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 650px) {
+    .site-header {
+        padding: 36px 0;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
